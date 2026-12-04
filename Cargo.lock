@@ -505,7 +505,7 @@ dependencies = [
 [[package]]
 name = "baseview"
 version = "0.3.6"
-source = "git+https://github.com/mxm-audio/baseview?branch=main#1568058ea4eaa0eb27d4adc088272c164c68e7d5"
+source = "git+https://github.com/mxm-audio/baseview?branch=main#56784fced673ddffaceedfce238446d61459cbbf"
 dependencies = [
  "block2 0.6.2",
  "bytemuck",
