@@ -11,7 +11,6 @@ Off. Four cards — Space, Decay, Texture and Output — and a display of the de
 **Status: built.** A hundred factory spaces, fitted from impulse responses rendered from 3D room
 models, and twelve factory presets, still provisional. A space can also be fitted from your own
 impulse response: drop a WAV or AIFF file on the Space card, and the fitted space becomes the
-`Loaded` position and travels with your presets and projects. See `plans/plan-mxm-classic-verb.md`
-(in the private archive).
+`Loaded` position and travels with your presets and projects.
 
 GPL-3.0-or-later; see the repository's [`LICENSE`](../../LICENSE) at its root.

@@ -9,8 +9,7 @@ The nice-plug shell for **mxm-classic-verb**, an everyday algorithmic reverb who
 fitted from impulse responses. Identity, parameters, layouts, activity and tail, presets, loading a
 space from a dropped impulse response, the editor and the controller map. The DSP is
 [`crates/mxm-classic-verb-dsp`](../../crates/mxm-classic-verb-dsp/AGENTS.md); the fitter is
-[`crates/mxm-classic-verb-fit`](../../crates/mxm-classic-verb-fit/AGENTS.md); the plan is
-`plans/plan-mxm-classic-verb.md` in the private archive; the brief is
+[`crates/mxm-classic-verb-fit`](../../crates/mxm-classic-verb-fit/AGENTS.md); the brief is
 [`docs/briefs/mxm-classic-verb.md`](../../docs/briefs/mxm-classic-verb.md). Shared conventions — nice-plug's API, the preset rules, `process()` realtime rules, the editor
 contract — live in the parent and are not restated here.
 

@@ -7,8 +7,8 @@ rules are in [NOTES.md](NOTES.md).
 
 Framework-free DSP for `mxm-classic-verb`, depending only on `mxm-rng`: a feedback delay network reverberator
 whose **space** — the shape a fit produces — is separate from its **controls**, the performed
-quantities that act on it. The plan is `plans/plan-mxm-classic-verb.md` in the private archive;
-every method's source is `research:effects/feedback-delay-network-reverb.md`.
+quantities that act on it. Every method's source is
+`research:effects/feedback-delay-network-reverb.md`.
 
 This is P1. The spaces here are hand-authored; `crates/mxm-classic-verb-fit` produces fitted ones.
 
